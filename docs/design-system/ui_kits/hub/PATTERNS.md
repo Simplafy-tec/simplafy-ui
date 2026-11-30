@@ -195,8 +195,8 @@ window.toast(message, {
 
 ### Posição
 - Desktop: canto inferior-direito, empilha column-reverse
-- Mobile (≤768px): acima da bottom tab bar (76px de bottom), full-width com margem
-- Mobile com folha aberta (dialog ou alertdialog: folha baixa/alta, menu «Mais», confirmação): o aviso sobe ao topo (`top-3`, 12px) para não cobrir a ação da folha (ex.: «Guardei em lugar seguro» no 2FA). Fechada a folha, volta para baixo (76px). Cobrir por instantes o título da folha é aceito; o aviso fecha no X. Só no celular: no desktop o aviso segue embaixo à direita. (Artifact do Hub, versão 1796003215-4d3b)
+- Celular (abaixo de lg, 1024px): acima da bottom tab bar (76px de bottom), full-width com margem
+- Com folha aberta (dialog ou alertdialog: folha baixa/alta, gaveta, modal, menu «Mais», confirmação), o aviso sobe ao topo para não cobrir a ação da folha (ex.: «Guardei em lugar seguro» no 2FA; «Concluir» da gaveta). Abaixo de lg (1024px, celular): `top-3` (12px). Em lg ou mais (desktop): centralizado na janela, 20px do topo, mesma largura (~420px). Fechada a folha, volta ao lugar de sempre (celular 76px acima da barra; desktop embaixo à direita). Cobrir por instantes o título da folha é aceito; o aviso fecha no X. (Artifact do Hub, versões 1796003215-4d3b e 1796003658-d9a2)
 
 ### **Optimistic delete + Undo** — padrão obrigatório pra excluir cards/rows
 
