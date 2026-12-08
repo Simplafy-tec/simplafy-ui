@@ -10,7 +10,7 @@ const SelectGroup = SelectPrimitive.Group;
 const SelectValue = SelectPrimitive.Value;
 
 /**
- * Hub 2.0 — 40px, rounded-xs (igual `Input`), foco com focus-visible (não focus:).
+ * Hub 2.0 — 40px, rounded-md (igual `Input`), foco com focus-visible (não focus:).
  */
 const SelectTrigger = React.forwardRef<
   React.ComponentRef<typeof SelectPrimitive.Trigger>,
@@ -20,7 +20,7 @@ const SelectTrigger = React.forwardRef<
     ref={ref}
     className={cn(
       "relative box-border flex h-[40px] min-h-[40px] w-full min-w-0 items-center justify-between gap-2",
-      "whitespace-nowrap rounded-xs border border-border bg-card py-[5px] pl-[10px] pr-[26px] text-left",
+      "whitespace-nowrap rounded-md border border-border bg-card py-[5px] pl-[10px] pr-[26px] text-left",
       "font-sans text-sm font-normal leading-tight text-foreground shadow-sm",
       "transition-[border-color,box-shadow,background-color] duration-200",
       "placeholder:text-muted-foreground",

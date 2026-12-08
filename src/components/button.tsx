@@ -17,7 +17,7 @@ import { cn } from '../lib/utils';
 const TOQUE_40 = 'max-md:min-h-10 max-md:min-w-10 [@media(pointer:coarse)]:min-h-10 [@media(pointer:coarse)]:min-w-10';
 const buttonVariants = cva(
   [
-    'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-sm font-semibold font-sans text-[13px] leading-tight',
+    'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md font-semibold font-sans text-[13px] leading-tight',
     'cursor-pointer',
     'ring-offset-background transition-[background,color,border-color,box-shadow] duration-200',
     'focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-primary/20',
@@ -51,9 +51,9 @@ const buttonVariants = cva(
       },
       size: {
         default: `min-h-[34px] px-[14px] ${TOQUE_40}`,
-        sm: `min-h-7 rounded-xs px-2.5 text-[12.5px] [&_svg]:size-[13px] ${TOQUE_40}`,
-        lg: 'min-h-11 rounded-sm px-8 text-sm',
-        icon: 'size-10 min-h-10 min-w-10 shrink-0 rounded-xs px-0',
+        sm: `min-h-7 rounded-sm px-2.5 text-[12.5px] [&_svg]:size-[13px] ${TOQUE_40}`,
+        lg: 'min-h-11 rounded-md px-8 text-sm',
+        icon: 'size-10 min-h-10 min-w-10 shrink-0 rounded-md px-0',
       },
     },
     compoundVariants: [
