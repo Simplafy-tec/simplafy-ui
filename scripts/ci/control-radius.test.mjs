@@ -8,10 +8,11 @@ import { readFileSync } from 'node:fs';
 
 const ler = (n) => readFileSync(new URL(`../../src/components/${n}.tsx`, import.meta.url), 'utf8');
 
-test('Button: base md, sm = sm', () => {
+test('Button: base md, sm e icon = sm', () => {
   const button = ler('button');
   assert.match(button, /whitespace-nowrap rounded-md font-semibold/);
   assert.match(button, /sm: `min-h-7 rounded-sm /);
+  assert.match(button, /icon: '[^']*rounded-sm /);
 });
 
 test('Input, SelectTrigger e Textarea = md', () => {

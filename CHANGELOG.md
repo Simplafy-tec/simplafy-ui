@@ -4,7 +4,7 @@
 
 ### Alterado
 
-- **Canto de botão e campo no degrau do Hub V2.0.** `Button` (default, `lg`, `icon`), `Input`, `SelectTrigger` e `Textarea` passam a `rounded-md`; `Button size="sm"` passa a `rounded-sm`. Cartão, gaveta, menu e itens de lista não mudam. No Hub, `md` = 10px e `sm` = 8px (tokens do próprio Hub). Guarda: `scripts/ci/control-radius.test.mjs`.
+- **Canto de botão e campo no degrau do Hub V2.0.** `Button` (default, `lg`), `Input`, `SelectTrigger` e `Textarea` passam a `rounded-md`; `Button size="sm"` e `size="icon"` passam a `rounded-sm`. Cartão, gaveta, menu e itens de lista não mudam. No Hub, `md` = 10px e `sm` = 8px (tokens do próprio Hub). Guarda: `scripts/ci/control-radius.test.mjs`.
 
 ## [3.1.1] — 2026-11-08
 

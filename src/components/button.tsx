@@ -53,7 +53,7 @@ const buttonVariants = cva(
         default: `min-h-[34px] px-[14px] ${TOQUE_40}`,
         sm: `min-h-7 rounded-sm px-2.5 text-[12.5px] [&_svg]:size-[13px] ${TOQUE_40}`,
         lg: 'min-h-11 rounded-md px-8 text-sm',
-        icon: 'size-10 min-h-10 min-w-10 shrink-0 rounded-md px-0',
+        icon: 'size-10 min-h-10 min-w-10 shrink-0 rounded-sm px-0',
       },
     },
     compoundVariants: [

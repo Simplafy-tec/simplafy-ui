@@ -64,9 +64,9 @@ test('link some com altura, largura e padding de botão em qualquer size (size-a
   assert.match(button, /variant: 'link',[\s\S]*?'[^']*\bsize-auto\b[^']*\bmin-h-0\b[^']*\bmin-w-0\b[^']*\bpx-0\b/);
 });
 
-test('lg (44px) e icon (40×40): tamanho igual, canto md', () => {
+test('lg (44px) e icon (40×40): tamanho igual; canto lg=md, icon=sm', () => {
   assert.match(button, /lg: 'min-h-11 rounded-md px-8 text-sm'/);
-  assert.match(button, /icon: 'size-10 min-h-10 min-w-10 shrink-0 rounded-md px-0'/);
+  assert.match(button, /icon: 'size-10 min-h-10 min-w-10 shrink-0 rounded-sm px-0'/);
 });
 
 test('TabsList tem variante segmented e o tipo chega ao consumidor', () => {
