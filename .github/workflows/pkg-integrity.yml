@@ -1,0 +1,37 @@
+name: 🔎 Integrity de versão publicada do @simplafy-tec/ui
+
+# Imprime dist.integrity e dist.tarball de uma versão já publicada no GitHub
+# Packages, para quem precisa montar lockfile de consumidor sem token com
+# read:packages (TK-1880, pedido do hub-v2 para a 3.2.0). Só leitura.
+# ubuntu-latest pelo mesmo motivo do publish.yml: repo público, as VMs da org
+# não atendem repo público.
+on:
+  pull_request:
+    paths:
+      - .github/workflows/pkg-integrity.yml
+  workflow_dispatch:
+    inputs:
+      versao:
+        description: versão do @simplafy-tec/ui
+        required: true
+        default: '3.2.0'
+
+permissions:
+  contents: read
+  packages: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          registry-url: https://npm.pkg.github.com
+          scope: '@simplafy-tec'
+      - name: npm view
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSAO: ${{ inputs.versao || '3.2.0' }}
+        run: npm view "@simplafy-tec/ui@${VERSAO}" dist.integrity dist.tarball
